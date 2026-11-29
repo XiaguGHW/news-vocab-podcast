@@ -219,8 +219,8 @@
       ],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-24",
-      "next_review_on": "2026-11-27",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-11-30",
       "notes": [
         "需要重新无提示检验；提示不要提前给 supplement。"
       ],
@@ -251,6 +251,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "第14题：无提示正确。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round4-supplementary",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "附加的；I have attached the supplementary document for your reference",
+          "result": "hinted_correct",
+          "hint_requests": 0,
+          "note": "独立回答词义；询问附上后，句子及结尾由助手提供并跟读。"
         }
       ]
     },
@@ -640,8 +649,8 @@
       ],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-24",
-      "next_review_on": "2026-11-27",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [
         "本轮曾需要提示或忘记；同一轮随后答对不等于长期掌握。"
       ],
@@ -672,6 +681,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "第1题：无提示正确。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round4-in-line-with",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "与……符合；跟读 The decision is in line with the policy",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "词义独立回答；例句在助手给出后跟读。"
         }
       ]
     },
@@ -1294,7 +1312,7 @@
       "priority": "normal",
       "status": "reviewing",
       "last_practiced_on": "2026-11-29",
-      "next_review_on": "2026-12-02",
+      "next_review_on": "2026-11-30",
       "notes": [
         "名词，与 ambiguous 同源；词源说明不等于已掌握。",
         "尚未测验，不记录答对或错误。"
@@ -1326,6 +1344,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "名词意义和句意正确；口语中重复 in，单数 rule 合语法。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round4-ambiguity",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "There is some ambiguity in the rules",
+          "result": "hinted_correct",
+          "hint_requests": 0,
+          "note": "助手提供句首及情境。"
         }
       ],
       "ipa": "/ˌæmbɪˈɡjuːəti/"
@@ -1441,7 +1468,7 @@
       "priority": "normal",
       "status": "reviewing",
       "last_practiced_on": "2026-11-29",
-      "next_review_on": "2026-12-02",
+      "next_review_on": "2026-11-30",
       "notes": [
         "refine a system / method：在已有基础上进一步改进。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -1473,6 +1500,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "独立解释词义；句子为听到答案后跟读。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round4-refine",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "改善优化；We refined the plan based on feedback",
+          "result": "hinted_correct",
+          "hint_requests": 0,
+          "note": "助手提供句子并提示 the plan。"
         }
       ]
     },
@@ -1491,8 +1527,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-23",
-      "next_review_on": "2026-11-24",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-11-30",
       "notes": [
         "eligibility for a fee exemption：费用豁免资格；与 eligible 关联但保留独立词条。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -1506,6 +1542,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": ""
+        },
+        {
+          "event_id": "2026-11-29-voice-round4-eligibility",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "有资格；跟读 She meets the eligibility criteria 和 The application meets the eligibility criteria",
+          "result": "hinted_correct",
+          "hint_requests": 0,
+          "note": "词义回答；两个例句由助手提供后跟读。"
         }
       ]
     },
@@ -1584,7 +1629,7 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-23",
+      "last_practiced_on": "2026-11-29",
       "next_review_on": "2026-11-30",
       "notes": [
         "a pending payment：尚未处理完成的付款。",
@@ -1600,6 +1645,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "用户表示已经很熟悉"
+        },
+        {
+          "event_id": "2026-11-29-voice-round4-pending",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "还在进行中；The reimburse is still pending",
+          "result": "word_confusion",
+          "hint_requests": 0,
+          "note": "pending 表示等待处理或决定；reimburse 是动词，应使用名词 reimbursement，纠正后跟读。"
         }
       ]
     },
@@ -1888,8 +1942,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-24",
-      "next_review_on": "2026-11-27",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [
         "overlook a detail；a room overlooking the garden 中另有朝向、俯瞰的意思。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -1912,6 +1966,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "第9题：正确使用过去式。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round4-overlook",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "忽略；I overlooked an error in the table",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "独立造句。"
         }
       ]
     },
@@ -1931,7 +1994,7 @@
       "priority": "normal",
       "status": "reviewing",
       "last_practiced_on": "2026-11-29",
-      "next_review_on": "2026-12-02",
+      "next_review_on": "2026-11-30",
       "notes": [
         "a feasible plan / solution；较正式，考虑时间、资源等现实条件。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -1954,6 +2017,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": ""
+        },
+        {
+          "event_id": "2026-11-29-voice-round4-feasible",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "可行的；This solution is feasible",
+          "result": "hinted_correct",
+          "hint_requests": 0,
+          "note": "句子此前由助手提供。"
         }
       ]
     },
@@ -2006,7 +2078,7 @@
       "priority": "normal",
       "status": "reviewing",
       "last_practiced_on": "2026-11-29",
-      "next_review_on": "2026-12-02",
+      "next_review_on": "2026-11-30",
       "notes": [
         "reimburse someone for travel expenses；退还多收的房费用 refund 更自然。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -2047,6 +2119,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "题目为形容词 reimbursable。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round4-reimburse",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "The fee could be reimbursed due to a business trip",
+          "result": "hinted_correct",
+          "hint_requests": 0,
+          "note": "助手提示 business trip；随后跟读修改句。"
         }
       ]
     },
@@ -2098,8 +2179,8 @@
       ],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-24",
-      "next_review_on": "2026-11-27",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [
         "allocate time to tasks / resources to a project；常用于工作或正式语境。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -2140,6 +2221,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "第4题：正确表示分配预算。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round4-allocate",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "We allocate time for study / learning",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "根据中文情境造句。"
         }
       ]
     },
@@ -2182,6 +2272,15 @@
           "result": "hinted_correct",
           "hint_requests": 0,
           "note": "助手提示放在计划前；未单独解释词义。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round4-tentative",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "暂定的；we have an tentative plan",
+          "result": "form_error",
+          "hint_requests": 0,
+          "note": "应为 a tentative plan；此前已复习。"
         }
       ]
     },
@@ -2200,8 +2299,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-23",
-      "next_review_on": "2026-11-24",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-11-30",
       "notes": [
         "clear clutter；通常不可数，不一定全是垃圾。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -2215,6 +2314,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": ""
+        },
+        {
+          "event_id": "2026-11-29-voice-round4-clutter",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "杂物；The desk is full of clutter",
+          "result": "hinted_correct",
+          "hint_requests": 0,
+          "note": "助手先给出例句，用户跟读。"
         }
       ]
     },
@@ -2306,6 +2414,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": ""
+        },
+        {
+          "event_id": "2026-11-29-voice-round4-auxiliary",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "There is an auxiliary pump in the system",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "复习后造句。"
         }
       ]
     },
