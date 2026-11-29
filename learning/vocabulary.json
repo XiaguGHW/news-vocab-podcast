@@ -847,8 +847,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-23",
-      "next_review_on": "2026-11-26",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-11-30",
       "notes": [
         "常见 preliminary results：初步结果。",
         "尚未测验，不记录答对或错误。"
@@ -871,6 +871,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": ""
+        },
+        {
+          "event_id": "2026-11-29-voice-round2-preliminary",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "PR 开头；preliminary",
+          "result": "overcued_correct",
+          "hint_requests": 0,
+          "note": "用户回忆出 PR 开头；助手直接给出完整答案后跟读，未独立回忆。"
         }
       ],
       "ipa": "/prɪˈlɪməneri/"
@@ -1747,8 +1756,8 @@
       ],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-27",
-      "next_review_on": "2026-11-30",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [
         "动词：delegate tasks to someone。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -1780,6 +1789,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "独立正确。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round2-delegate",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "delegate tasks to team members",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": ""
         }
       ]
     },
@@ -1906,8 +1924,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-24",
-      "next_review_on": "2026-11-27",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [
         "reimburse someone for travel expenses；退还多收的房费用 refund 更自然。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -1930,6 +1948,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "第10题：正确表示报销。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round2-reimburse",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "报销",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "题目为名词 reimbursement，关联动词 reimburse。"
         }
       ]
     },
@@ -2320,8 +2347,8 @@
       ],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-27",
-      "next_review_on": "2026-11-28",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "history": [
         {
           "event_id": "2026-11-24-interactive-review-retained-q13",
@@ -2358,6 +2385,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "同轮重测正确，保留此前拼写错误。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round2-articulated",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "有关节的",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "机械语境。"
         }
       ]
     },
@@ -2379,8 +2415,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-27",
-      "next_review_on": "2026-11-28",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "history": [
         {
           "event_id": "2026-11-27-review-roll-back-q13",
@@ -2390,6 +2426,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "短语独立正确。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round2-in-contrast",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "in contrast",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": ""
         }
       ]
     },
