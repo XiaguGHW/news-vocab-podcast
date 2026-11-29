@@ -2805,6 +2805,33 @@
           "note": "最初与 rollback 混淆；解释后说出短语，完整句为跟读助手示例。"
         }
       ]
+    },
+    {
+      "id": "obsolete",
+      "en": "obsolete",
+      "forms": [],
+      "zh": "过时的；淘汰的",
+      "notes": [
+        "常用于不再适用的技术或系统。"
+      ],
+      "added_on": "2026-11-29",
+      "learning_source": "current_conversation_explicit_word_question",
+      "episode_ids": [],
+      "priority": "normal",
+      "status": "reviewing",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
+      "history": [
+        {
+          "event_id": "2026-11-29-voice-obsolete",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "过时；Our working system is obsolete and needs to be updated",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "回答词义后，根据中文情境造句；working system 表示工作中的系统，旧系统可说 old system。"
+        }
+      ]
     }
   ],
   "excluded_words": [
