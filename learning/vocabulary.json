@@ -397,8 +397,8 @@
       ],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-27",
-      "next_review_on": "2026-11-30",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [
         "重点：eligible 拼写，以及 eligible for 搭配。"
       ],
@@ -429,6 +429,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "eligible for 正确。"
+        },
+        {
+          "event_id": "2026-11-29-voice-review-eligible",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "eligible 就有资格的",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "正确解释 eligible。"
         }
       ]
     },
@@ -528,8 +537,8 @@
       ],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-27",
-      "next_review_on": "2026-11-28",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-11-30",
       "notes": [
         "本轮曾需要提示或忘记；同一轮随后答对不等于长期掌握。"
       ],
@@ -587,6 +596,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "同轮讲解后重测正确，保留遗忘。"
+        },
+        {
+          "event_id": "2026-11-29-voice-review-revise",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "修改是 revise；this report still need to be revised",
+          "result": "form_error",
+          "hint_requests": 0,
+          "note": "词义正确；单数主语应使用 needs，属于主谓一致而非时态问题。"
         }
       ]
     },
@@ -1230,8 +1248,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-27",
-      "next_review_on": "2026-11-30",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [
         "名词，与 ambiguous 同源；词源说明不等于已掌握。",
         "尚未测验，不记录答对或错误。"
@@ -1254,6 +1272,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "名词独立正确。"
+        },
+        {
+          "event_id": "2026-11-29-voice-review-ambiguity",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "歧义；There is ambiguity in in the rule",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "名词意义和句意正确；口语中重复 in，单数 rule 合语法。"
         }
       ],
       "ipa": "/ˌæmbɪˈɡjuːəti/"
@@ -1519,8 +1546,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-27",
-      "next_review_on": "2026-11-30",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [
         "find a workaround：先绕过问题使事情继续，不保证修复根源。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -1543,6 +1570,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "独立正确。"
+        },
+        {
+          "event_id": "2026-11-29-voice-review-workaround",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "另外一种解决办法，替代的办法",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "正确解释变通解决办法。"
         }
       ]
     },
@@ -2191,8 +2227,8 @@
       ],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-27",
-      "next_review_on": "2026-11-30",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "history": [
         {
           "event_id": "2026-11-24-interactive-review-retained-q08",
@@ -2220,6 +2256,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "气缸行程，独立正确。"
+        },
+        {
+          "event_id": "2026-11-29-voice-review-stroke",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "stroke是行程的意思",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "机械语境正确。"
         }
       ]
     },
