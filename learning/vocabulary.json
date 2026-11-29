@@ -56,8 +56,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-27",
-      "next_review_on": "2026-11-30",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [],
       "history": [
         {
@@ -86,6 +86,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "第14题：正确使用过去式。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round3-retrieve",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "检索",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "retrieved the documents。"
         }
       ]
     },
@@ -259,8 +268,8 @@
       ],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-27",
-      "next_review_on": "2026-11-28",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-11-30",
       "notes": [
         "部分 constitute 整体；虽然本题答对，之后用户明确自述三词难记，需优先复习。"
       ],
@@ -291,6 +300,15 @@
           "result": "word_confusion",
           "hint_requests": 0,
           "note": "第15题：目标 constitute；输入 comprises，复数主语须用 comprise。标准整体 comprises 部分与题目部分 constitute 整体方向不同；记录词义方向及词形。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round3-constitute",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "four team member constitute this team；four people",
+          "result": "form_error",
+          "hint_requests": 0,
+          "note": "正确使用 constitute；复数应为 four team members。"
         }
       ]
     },
@@ -931,8 +949,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-23",
-      "next_review_on": "2026-11-24",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [
         "强调尚未最终确定，之后可能改变；与 preliminary 对比。",
         "尚未测验，不记录答对或错误。"
@@ -955,6 +973,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "目标 tentative，但 provisional 亦为自然正确答案；不算 tentative 作答"
+        },
+        {
+          "event_id": "2026-11-29-voice-round3-provisional",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "目前暂定的",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": ""
         }
       ],
       "ipa": "/prəˈvɪʒənəl/"
@@ -1048,8 +1075,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-23",
-      "next_review_on": "2026-11-24",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [
         "论文中常表示阐述或列出，需依原句选择义项。",
         "尚未测验，不记录答对或错误。"
@@ -1063,6 +1090,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": ""
+        },
+        {
+          "event_id": "2026-11-29-voice-round3-set-out",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "设立、设定；sets out the rules",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "语境中为阐明或规定规则。"
         }
       ],
       "ipa": "/set aʊt/"
@@ -1344,8 +1380,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-24",
-      "next_review_on": "2026-11-27",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [
         "a discrepancy between A and B：两处本应对应的信息不一致。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -1377,6 +1413,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "第5题：无提示正确。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round3-discrepancy",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "分歧、不一致；find a discrepancy；跟读 we found a discrepancy",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "独立造出短语；句子为助手示范后跟读。"
         }
       ]
     },
@@ -1395,8 +1440,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-27",
-      "next_review_on": "2026-11-30",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [
         "refine a system / method：在已有基础上进一步改进。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -1419,6 +1464,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "第10题：正确使用过去式。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round3-refine",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "把它修改完善得更好；跟读 refined the method based on feedback",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "独立解释词义；句子为听到答案后跟读。"
         }
       ]
     },
@@ -1470,8 +1524,8 @@
       ],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-24",
-      "next_review_on": "2026-11-27",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-11-30",
       "notes": [
         "an exemption from a fee：免缴费用。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -1503,6 +1557,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "第6题：无提示正确。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round3-exemption",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "例外；student has an exemption from the fee",
+          "result": "hinted_correct",
+          "hint_requests": 0,
+          "note": "解释词义并提示 from 后造句；单数 student 前需冠词。"
         }
       ]
     },
@@ -1798,6 +1861,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": ""
+        },
+        {
+          "event_id": "2026-11-29-voice-round3-delegate",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "向她的团队委派任务",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": ""
         }
       ]
     },
@@ -1858,8 +1930,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-23",
-      "next_review_on": "2026-11-24",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "notes": [
         "a feasible plan / solution；较正式，考虑时间、资源等现实条件。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -1870,6 +1942,15 @@
           "date": "2026-11-23",
           "source": "visible_conversation_quiz",
           "response": "feasible",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": ""
+        },
+        {
+          "event_id": "2026-11-29-voice-round3-feasible",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "可行的",
           "result": "independent_correct",
           "hint_requests": 0,
           "note": ""
@@ -1957,6 +2038,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "题目为名词 reimbursement，关联动词 reimburse。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round3-reimburse",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "reimbursable 是可以报销的吗",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "题目为形容词 reimbursable。"
         }
       ]
     },
@@ -2068,8 +2158,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-23",
-      "next_review_on": "2026-11-24",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-11-30",
       "notes": [
         "a tentative booking / date / plan：安排可能再调整。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -2083,6 +2173,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": ""
+        },
+        {
+          "event_id": "2026-11-29-voice-round3-tentative",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "tentative plan",
+          "result": "hinted_correct",
+          "hint_requests": 0,
+          "note": "助手提示放在计划前；未单独解释词义。"
         }
       ]
     },
@@ -2169,8 +2268,8 @@
       ],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-27",
-      "next_review_on": "2026-11-30",
+      "last_practiced_on": "2026-11-29",
+      "next_review_on": "2026-12-02",
       "history": [
         {
           "event_id": "2026-11-24-interactive-review-retained-q02",
@@ -2198,6 +2297,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "第13题：无提示正确。"
+        },
+        {
+          "event_id": "2026-11-29-voice-round3-auxiliary",
+          "date": "2026-11-29",
+          "source": "visible_conversation_quiz",
+          "response": "辅助的",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": ""
         }
       ]
     },
