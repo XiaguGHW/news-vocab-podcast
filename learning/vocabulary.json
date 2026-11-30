@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-11-29",
+  "updated_on": "2026-11-30",
   "timezone": "Europe/Berlin",
   "owner_scope": "personal_english_vocabulary",
   "provenance": "本对话可见学习与作答记录；不推断其他对话、播客收听或未作答题的结果。",
@@ -2832,6 +2832,26 @@
           "note": "回答词义后，根据中文情境造句；working system 表示工作中的系统，旧系统可说 old system。"
         }
       ]
+    },
+    {
+      "id": "manifest",
+      "en": "manifest",
+      "forms": [
+        "manifested",
+        "manifesting",
+        "manifests"
+      ],
+      "zh": "表现出；显现；表明（动词）；明显的，显而易见的（形容词）",
+      "ipa": "/ˈmænɪfest/",
+      "added_on": "2026-11-30",
+      "learning_source": "current_conversation_explicit_study",
+      "episode_ids": [],
+      "priority": "normal",
+      "status": "introduced_unassessed",
+      "last_practiced_on": null,
+      "next_review_on": "2026-12-01",
+      "notes": [],
+      "history": []
     }
   ],
   "excluded_words": [
