@@ -2891,6 +2891,26 @@
         "用户在讲解及示范后练习该句，尚需无提示复习。"
       ],
       "history": []
+    },
+    {
+      "id": "be-made-up-of",
+      "en": "be made up of",
+      "forms": [
+        "is made up of"
+      ],
+      "zh": "由……组成",
+      "de": "aus ... bestehen",
+      "added_on": "2026-12-02",
+      "learning_source": "current_conversation_explicit_new_words",
+      "episode_ids": [],
+      "priority": "high",
+      "status": "reviewing",
+      "last_practiced_on": "2026-12-02",
+      "next_review_on": "2026-12-03",
+      "notes": [
+        "表达整体由若干部分组成；讲解后跟读，需无提示复习。"
+      ],
+      "history": []
     }
   ],
   "excluded_words": [
