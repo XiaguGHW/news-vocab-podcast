@@ -2744,11 +2744,21 @@
       "added_on": "2026-11-29",
       "learning_source": "current_conversation_explicit_word_question",
       "episode_ids": [],
-      "priority": "normal",
-      "status": "introduced_unassessed",
-      "last_practiced_on": null,
-      "next_review_on": "2026-11-30",
-      "history": []
+      "priority": "high",
+      "status": "reviewing",
+      "last_practiced_on": "2026-12-02",
+      "next_review_on": "2026-12-03",
+      "history": [
+        {
+          "event_id": "2026-12-02-voice-egregious",
+          "date": "2026-12-02",
+          "source": "visible_conversation_quiz",
+          "response": "忘记了；There was an egregious error in the report, so we need to correct it as soon as possible",
+          "result": "hinted_correct",
+          "hint_requests": 1,
+          "note": "未回忆词义；讲解后造句，发音需要提示与重复。"
+        }
+      ]
     },
     {
       "id": "contingency",
@@ -2846,12 +2856,22 @@
       "added_on": "2026-11-30",
       "learning_source": "current_conversation_explicit_study",
       "episode_ids": [],
-      "priority": "normal",
-      "status": "introduced_unassessed",
-      "last_practiced_on": null,
-      "next_review_on": "2026-12-01",
+      "priority": "high",
+      "status": "reviewing",
+      "last_practiced_on": "2026-12-02",
+      "next_review_on": "2026-12-03",
       "notes": [],
-      "history": []
+      "history": [
+        {
+          "event_id": "2026-12-02-voice-manifest",
+          "date": "2026-12-02",
+          "source": "visible_conversation_quiz",
+          "response": "显示的、展览的；The problem manifests during testing",
+          "result": "hinted_correct",
+          "hint_requests": 1,
+          "note": "词义部分记得，讲解后造句；询问过去式 manifested 后跟读。"
+        }
+      ]
     },
     {
       "id": "contingent-on",
