@@ -2911,6 +2911,36 @@
         "表达整体由若干部分组成；讲解后跟读，需无提示复习。"
       ],
       "history": []
+    },
+    {
+      "id": "consist-of",
+      "en": "consist of",
+      "forms": [
+        "consists of"
+      ],
+      "zh": "由……组成",
+      "de": "aus ... bestehen",
+      "added_on": "2026-12-02",
+      "learning_source": "current_conversation_explicit_new_words",
+      "episode_ids": [],
+      "priority": "high",
+      "status": "reviewing",
+      "last_practiced_on": "2026-12-02",
+      "next_review_on": "2026-12-03",
+      "notes": [
+        "讲解和示范后练习；需要无提示复习。"
+      ],
+      "history": [
+        {
+          "event_id": "2026-12-02-voice-consist-of",
+          "date": "2026-12-02",
+          "source": "visible_conversation_quiz",
+          "response": "This team consists of four engineers and twelve students",
+          "result": "hinted_correct",
+          "hint_requests": 0,
+          "note": "助手先给出完整句子，随后跟读。"
+        }
+      ]
     }
   ],
   "excluded_words": [
