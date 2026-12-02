@@ -851,8 +851,8 @@
       ],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-23",
-      "next_review_on": "2026-11-24",
+      "last_practiced_on": "2026-12-02",
+      "next_review_on": "2026-12-05",
       "notes": [
         "仅讲解过，未独立测验；不得标记掌握。",
         "部分 compose 整体；整体 is composed of 部分。与 comprise、constitute 对比。"
@@ -866,6 +866,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "be composed of"
+        },
+        {
+          "event_id": "2026-12-02-voice-review-compose",
+          "date": "2026-12-02",
+          "source": "visible_conversation_quiz",
+          "response": "组成；The report is composed of several slides",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "独立回答词义并造句；be composed of 是标准表达。"
         }
       ]
     },
@@ -1051,8 +1060,8 @@
       ],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-24",
-      "next_review_on": "2026-11-27",
+      "last_practiced_on": "2026-12-02",
+      "next_review_on": "2026-12-05",
       "notes": [
         "borderline case：边界案例；原输入 revisionborderline 按两个词处理。",
         "尚未测验，不记录答对或错误。"
@@ -1075,6 +1084,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "第2题：无提示正确。"
+        },
+        {
+          "event_id": "2026-12-02-voice-review-borderline",
+          "date": "2026-12-02",
+          "source": "visible_conversation_quiz",
+          "response": "边界情况的；This is a borderline case, we need to double check it",
+          "result": "hinted_correct",
+          "hint_requests": 0,
+          "note": "独立回答词义；在情境提示下造句。"
         }
       ],
       "ipa": "/ˈbɔːrdərlaɪn/"
@@ -1527,8 +1545,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-29",
-      "next_review_on": "2026-11-30",
+      "last_practiced_on": "2026-12-02",
+      "next_review_on": "2026-12-05",
       "notes": [
         "eligibility for a fee exemption：费用豁免资格；与 eligible 关联但保留独立词条。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -1551,6 +1569,15 @@
           "result": "hinted_correct",
           "hint_requests": 0,
           "note": "词义回答；两个例句由助手提供后跟读。"
+        },
+        {
+          "event_id": "2026-12-02-voice-review-eligibility",
+          "date": "2026-12-02",
+          "source": "visible_conversation_quiz",
+          "response": "有资格；We need to confirm your eligibility for reimbursement",
+          "result": "hinted_correct",
+          "hint_requests": 0,
+          "note": "词义基本正确，讲解后跟读报销例句。"
         }
       ]
     },
@@ -1942,8 +1969,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-29",
-      "next_review_on": "2026-12-02",
+      "last_practiced_on": "2026-12-02",
+      "next_review_on": "2026-12-05",
       "notes": [
         "overlook a detail；a room overlooking the garden 中另有朝向、俯瞰的意思。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -1975,6 +2002,15 @@
           "result": "independent_correct",
           "hint_requests": 0,
           "note": "独立造句。"
+        },
+        {
+          "event_id": "2026-12-02-voice-review-overlook",
+          "date": "2026-12-02",
+          "source": "visible_conversation_quiz",
+          "response": "忽略了、忽视了；I overlooked the attachment",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "词义独立正确；跟读例句。"
         }
       ]
     },
@@ -2248,8 +2284,8 @@
       ],
       "priority": "normal",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-29",
-      "next_review_on": "2026-11-30",
+      "last_practiced_on": "2026-12-02",
+      "next_review_on": "2026-12-05",
       "notes": [
         "a tentative booking / date / plan：安排可能再调整。",
         "用户在本对话明确列为生词，已逐项讲解；尚无实际测验答案，不因视频发布推断收听或掌握。"
@@ -2281,6 +2317,15 @@
           "result": "form_error",
           "hint_requests": 0,
           "note": "应为 a tentative plan；此前已复习。"
+        },
+        {
+          "event_id": "2026-12-02-voice-review-tentative",
+          "date": "2026-12-02",
+          "source": "visible_conversation_quiz",
+          "response": "暂定的；The meeting plan is tentative",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "独立回答词义；将 meeting plan 改为 meeting time 后跟读。"
         }
       ]
     },
@@ -2802,8 +2847,8 @@
       "episode_ids": [],
       "priority": "high",
       "status": "reviewing",
-      "last_practiced_on": "2026-11-29",
-      "next_review_on": "2026-11-30",
+      "last_practiced_on": "2026-12-02",
+      "next_review_on": "2026-12-05",
       "history": [
         {
           "event_id": "2026-11-29-voice-rollout",
@@ -2813,6 +2858,15 @@
           "result": "word_confusion",
           "hint_requests": 0,
           "note": "最初与 rollback 混淆；解释后说出短语，完整句为跟读助手示例。"
+        },
+        {
+          "event_id": "2026-12-02-voice-review-rollout",
+          "date": "2026-12-02",
+          "source": "visible_conversation_quiz",
+          "response": "发布；I plan to roll out my developed software next month",
+          "result": "independent_correct",
+          "hint_requests": 0,
+          "note": "词义独立正确；造句后给出更自然表达。"
         }
       ]
     },
